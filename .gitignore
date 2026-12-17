@@ -5,3 +5,4 @@ uploads/avatars/*
 !uploads/items/seed-*.jpg
 !uploads/avatars/.gitkeep
 .DS_Store
+.DS_Store
