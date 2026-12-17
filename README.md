@@ -58,3 +58,4 @@ foundit/
 - Upload qua 5 cửa: lỗi upload, dung lượng ≤ 2 MB, kiểu thật bằng `finfo`, tên ngẫu nhiên `random_bytes`, `move_uploaded_file`.
 - Mọi output qua `e()` (`htmlspecialchars`).
 - Làm thêm: khoá đăng nhập 15 phút sau 5 lần sai liên tiếp (bảng `login_attempts`).
+# PHPLab03
